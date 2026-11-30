@@ -1203,7 +1203,9 @@
       },
       "117131169": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/hammaro/anneberg/117131169/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-11-30",
+        "sald": "2026-11-30"
       },
       "127504663": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/filipstad/filipstad/127504663/",
@@ -1586,7 +1588,9 @@
       },
       "81801878": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/alster/81801878/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-11-30",
+        "sald": "2026-11-30"
       },
       "99100222": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/lungvik-skattkarr/99100222/",
@@ -3248,7 +3252,9 @@
       },
       "129189453": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/helsingborg/eskilsminne/129189453/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-11-30",
+        "sald": "2026-11-30"
       },
       "129465205": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/oceanhamnen/129465205/",
@@ -3303,6 +3309,10 @@
       "129269547": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/helsingborg/ramlosagarden/129269547/",
         "status": "REDO"
+      },
+      "129659987": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/bastad/forslov/129659987/",
+        "status": "Till salu"
       }
     }
   },

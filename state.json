@@ -1684,6 +1684,14 @@
       "128365117": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/grums/gronberg/128365117/",
         "status": "REDO"
+      },
+      "129757883": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129757883/",
+        "status": "Till salu"
+      },
+      "120918595": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/klara/120918595/",
+        "status": "Till salu"
       }
     },
     "Helsingborg": {
@@ -3320,6 +3328,10 @@
       },
       "129697885": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/landskrona/borstahusen/129697885/",
+        "status": "Till salu"
+      },
+      "129132005": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/landskrona/vaster/129132005/",
         "status": "Till salu"
       }
     }

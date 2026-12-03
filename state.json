@@ -1692,6 +1692,10 @@
       "120918595": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/klara/120918595/",
         "status": "Till salu"
+      },
+      "114172823": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/valberg/nor/114172823/",
+        "status": "REDO"
       }
     },
     "Helsingborg": {
@@ -3332,6 +3336,10 @@
       },
       "129132005": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/landskrona/vaster/129132005/",
+        "status": "Till salu"
+      },
+      "102614068": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/hyllinge/hyllinge/102614068/",
         "status": "Till salu"
       }
     }

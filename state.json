@@ -1178,7 +1178,9 @@
       },
       "127916315": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/haga/127916315/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-04",
+        "sald": "2026-12-04"
       },
       "124604311": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/skattkarr/skattkarr/124604311/",
@@ -1701,6 +1703,10 @@
       "127645491": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/127645491/",
         "status": "REDO"
+      },
+      "128524593": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/grava/128524593/",
+        "status": "Till salu"
       }
     },
     "Helsingborg": {
@@ -3288,7 +3294,9 @@
       },
       "129416645": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/angelholm/fridhem/129416645/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-04",
+        "sald": "2026-12-04"
       },
       "128793913": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/angelholm/luntertun/128793913/",
@@ -3349,6 +3357,14 @@
       "102614068": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/hyllinge/hyllinge/102614068/",
         "status": "Till salu"
+      },
+      "130015981": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/gard/angelholm/utvalinge/130015981/",
+        "status": "REDO"
+      },
+      "130039243": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/angelholm/havsbaden/130039243/",
+        "status": "REDO"
       }
     }
   },

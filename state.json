@@ -1627,7 +1627,9 @@
       },
       "127125289": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/granhult/127125289/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-07",
+        "sald": "2026-12-07"
       },
       "121528449": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/tomt/karlstad/edsgatan/121528449/",
@@ -1706,6 +1708,10 @@
       },
       "128524593": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/grava/128524593/",
+        "status": "Till salu"
+      },
+      "117938559": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/kristinehamn/marieberg/117938559/",
         "status": "Till salu"
       }
     },
@@ -2033,7 +2039,9 @@
       },
       "121990443": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/helsingborg/hittarp/121990443/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-07",
+        "sald": "2026-12-07"
       },
       "112994493": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/odakra/odakra/112994493/",
@@ -3274,7 +3282,9 @@
       },
       "129347295": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/angelholm/luntertun/129347295/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-07",
+        "sald": "2026-12-07"
       },
       "100622630": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/ringstorp/100622630/",
@@ -3369,6 +3379,10 @@
       "130039243": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/angelholm/havsbaden/130039243/",
         "status": "REDO"
+      },
+      "130015997": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/angelholm/fridhem/130015997/",
+        "status": "Till salu"
       }
     }
   },

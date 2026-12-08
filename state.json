@@ -1587,7 +1587,9 @@
       },
       "129514781": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/sodra-kroppkarr/129514781/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-08",
+        "sald": "2026-12-08"
       },
       "81801878": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/alster/81801878/",
@@ -1713,6 +1715,22 @@
       "117938559": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/kristinehamn/marieberg/117938559/",
         "status": "Till salu"
+      },
+      "126576645": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/herrhagen/126576645/",
+        "status": "REDO"
+      },
+      "129738627": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/storfors/storfors/129738627/",
+        "status": "REDO"
+      },
+      "129825599": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129825599/",
+        "status": "Till salu"
+      },
+      "128842985": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/skoghall/128842985/",
+        "status": "REDO"
       }
     },
     "Helsingborg": {
@@ -2045,7 +2063,9 @@
       },
       "112994493": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/odakra/odakra/112994493/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-08",
+        "sald": "2026-12-08"
       },
       "113784473": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/adolfsberg/113784473/",
@@ -3383,6 +3403,10 @@
       "130015997": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/angelholm/fridhem/130015997/",
         "status": "Till salu"
+      },
+      "130016093": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/angelholm/skalderviken/130016093/",
+        "status": "REDO"
       }
     }
   },

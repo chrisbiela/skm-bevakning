@@ -1285,7 +1285,8 @@
       },
       "127507479": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/grums/grums/127507479/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-10"
       },
       "126924421": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/gard/segerstad/126924421/",
@@ -1698,7 +1699,9 @@
       },
       "120918595": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/klara/120918595/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-10",
+        "sald": "2026-12-10"
       },
       "114172823": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/valberg/nor/114172823/",
@@ -3012,7 +3015,9 @@
       },
       "107760048": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/helsingborg/helsingborgs-maria/107760048/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-10",
+        "sald": "2026-12-10"
       },
       "127858673": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/morarp/morarp/127858673/",
@@ -3394,7 +3399,8 @@
       },
       "130015981": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/gard/angelholm/utvalinge/130015981/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-10"
       },
       "130039243": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/angelholm/havsbaden/130039243/",
@@ -3410,6 +3416,10 @@
       },
       "127486097": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/rosengarden/127486097/",
+        "status": "Till salu"
+      },
+      "130015945": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/ossjo/ossjo/130015945/",
         "status": "Till salu"
       }
     }

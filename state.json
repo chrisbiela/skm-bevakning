@@ -431,7 +431,8 @@
       },
       "123456653": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/123456653/",
-        "status": "Till salu"
+        "status": "REDO",
+        "andrad": "2026-12-11"
       },
       "123428221": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/inre-hamn/123428221/",
@@ -1507,7 +1508,8 @@
       },
       "124868893": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/molkom/nyed/124868893/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-11"
       },
       "129101725": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129101725/",
@@ -1640,7 +1642,9 @@
       },
       "93903262": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/kanikenasholmen/93903262/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-11",
+        "sald": "2026-12-11"
       },
       "129207555": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/herrhagen/129207555/",
@@ -1713,7 +1717,9 @@
       },
       "128524593": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/grava/128524593/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-11",
+        "sald": "2026-12-11"
       },
       "117938559": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/kristinehamn/marieberg/117938559/",
@@ -1734,6 +1740,10 @@
       "128842985": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/skoghall/128842985/",
         "status": "REDO"
+      },
+      "129067003": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129067003/",
+        "status": "Såld"
       }
     },
     "Helsingborg": {
@@ -3359,7 +3369,9 @@
       },
       "128655357": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/odakra/odakra/128655357/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-11",
+        "sald": "2026-12-11"
       },
       "126629083": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/slottshojden/126629083/",

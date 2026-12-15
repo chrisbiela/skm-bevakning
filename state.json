@@ -1744,6 +1744,10 @@
       "129067003": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129067003/",
         "status": "Såld"
+      },
+      "130137109": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/tingvallastaden/130137109/",
+        "status": "REDO"
       }
     },
     "Helsingborg": {
@@ -3432,6 +3436,10 @@
       },
       "130015945": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/ossjo/ossjo/130015945/",
+        "status": "Till salu"
+      },
+      "129190963": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/landskrona/vastra-faladen/129190963/",
         "status": "Till salu"
       }
     }

@@ -1748,6 +1748,26 @@
       "130137109": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/tingvallastaden/130137109/",
         "status": "REDO"
+      },
+      "129669203": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129669203/",
+        "status": "REDO"
+      },
+      "129517419": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129517419/",
+        "status": "REDO"
+      },
+      "123417805": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/123417805/",
+        "status": "Till salu"
+      },
+      "130007805": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/130007805/",
+        "status": "REDO"
+      },
+      "128796161": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/fritidshus/kristinehamn/maron/128796161/",
+        "status": "Såld"
       }
     },
     "Helsingborg": {
@@ -3223,7 +3243,9 @@
       },
       "112737675": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/planteringen/112737675/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-16",
+        "sald": "2026-12-16"
       },
       "128913147": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/ekeby/ekeby/128913147/",

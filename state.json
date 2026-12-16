@@ -1675,7 +1675,9 @@
       },
       "127344563": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/bryggudden/127344563/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-16",
+        "sald": "2026-12-16"
       },
       "129152025": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/jagartorpet-farjestad/129152025/",
@@ -1768,6 +1770,10 @@
       "128796161": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/fritidshus/kristinehamn/maron/128796161/",
         "status": "Såld"
+      },
+      "129984035": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/skoghall/129984035/",
+        "status": "REDO"
       }
     },
     "Helsingborg": {
@@ -3454,7 +3460,9 @@
       },
       "127486097": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/rosengarden/127486097/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-16",
+        "sald": "2026-12-16"
       },
       "130015945": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/ossjo/ossjo/130015945/",
@@ -3463,6 +3471,10 @@
       "129190963": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/landskrona/vastra-faladen/129190963/",
         "status": "Till salu"
+      },
+      "109099952": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/larod/109099952/",
+        "status": "REDO"
       }
     }
   },

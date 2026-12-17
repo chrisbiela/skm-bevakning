@@ -1648,8 +1648,9 @@
       },
       "129207555": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/herrhagen/129207555/",
-        "status": "Till salu",
-        "andrad": "2026-11-25"
+        "status": "Såld",
+        "andrad": "2026-12-17",
+        "sald": "2026-12-17"
       },
       "124700367": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/kristinehamn/kristinehamn/124700367/",
@@ -1778,6 +1779,14 @@
       "129582787": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/granhult/129582787/",
         "status": "Såld"
+      },
+      "126453337": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/skoghall/hammaro/126453337/",
+        "status": "REDO"
+      },
+      "123573393": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/valberg/nor/123573393/",
+        "status": "REDO"
       }
     },
     "Helsingborg": {

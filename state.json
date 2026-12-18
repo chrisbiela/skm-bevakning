@@ -3448,7 +3448,9 @@
       },
       "129132005": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/landskrona/vaster/129132005/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-18",
+        "sald": "2026-12-18"
       },
       "102614068": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/hyllinge/hyllinge/102614068/",
@@ -3487,6 +3489,10 @@
       },
       "109099952": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/larod/109099952/",
+        "status": "REDO"
+      },
+      "129657899": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/slottshojden/129657899/",
         "status": "REDO"
       }
     }

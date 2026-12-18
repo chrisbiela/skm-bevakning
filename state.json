@@ -472,7 +472,8 @@
       },
       "116967801": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/116967801/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-18"
       },
       "122567787": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/122567787/",
@@ -1378,7 +1379,9 @@
       },
       "119954909": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/119954909/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-18",
+        "sald": "2026-12-18"
       },
       "109377568": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/fritidshus/kristinehamn/klingstorpsviken/109377568/",
@@ -1624,7 +1627,9 @@
       },
       "120260721": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/skattkarr/ostra-fagelvik/120260721/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-18",
+        "sald": "2026-12-18"
       },
       "114476397": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/inre-hamn/114476397/",

@@ -489,7 +489,8 @@
       },
       "110146914": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/kristinehamn/kristinehamn/110146914/",
-        "status": "Till salu"
+        "status": "REDO",
+        "andrad": "2026-12-19"
       },
       "121899799": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/kanikenasholmen/121899799/",
@@ -1367,7 +1368,9 @@
       },
       "124249399": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/kristinehamn/irisdal/124249399/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-19",
+        "sald": "2026-12-19"
       },
       "127651427": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/inre-hamn/127651427/",
@@ -1739,7 +1742,9 @@
       },
       "129738627": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/storfors/storfors/129738627/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-19",
+        "sald": "2026-12-19"
       },
       "129825599": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129825599/",

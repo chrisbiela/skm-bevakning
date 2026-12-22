@@ -1638,7 +1638,9 @@
       },
       "114476397": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/inre-hamn/114476397/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-22",
+        "sald": "2026-12-22"
       },
       "127125289": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/granhult/127125289/",
@@ -1799,6 +1801,10 @@
       "123573393": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/valberg/nor/123573393/",
         "status": "REDO"
+      },
+      "128404363": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/lorensberg/128404363/",
+        "status": "Såld"
       }
     },
     "Helsingborg": {

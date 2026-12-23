@@ -1584,7 +1584,9 @@
       },
       "129440493": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/hammaro/129440493/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-23",
+        "sald": "2026-12-23"
       },
       "128638283": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/rud/128638283/",
@@ -1622,7 +1624,9 @@
       },
       "122525899": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/centrum/122525899/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-23",
+        "sald": "2026-12-23"
       },
       "127214935": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/kristinehamn/visnum/127214935/",
@@ -3513,6 +3517,14 @@
       "129657899": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/slottshojden/129657899/",
         "status": "REDO"
+      },
+      "130069971": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/angelholm/fridhem/130069971/",
+        "status": "REDO"
+      },
+      "130122979": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/odakra/odakra/130122979/",
+        "status": "Till salu"
       }
     }
   },

@@ -1710,7 +1710,9 @@
       },
       "129181715": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/kil/stora-kil/129181715/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-26",
+        "sald": "2026-12-26"
       },
       "128365117": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/grums/gronberg/128365117/",
@@ -1756,7 +1758,9 @@
       },
       "129825599": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129825599/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-26",
+        "sald": "2026-12-26"
       },
       "128842985": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/skoghall/128842985/",
@@ -1813,6 +1817,14 @@
       "128838221": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/norrstrand/128838221/",
         "status": "Såld"
+      },
+      "123861149": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/123861149/",
+        "status": "Till salu"
+      },
+      "122837075": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/fritidshus/kristinehamn/kristinehamn/122837075/",
+        "status": "Till salu"
       }
     },
     "Helsingborg": {

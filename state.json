@@ -1698,7 +1698,8 @@
       },
       "129152025": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/jagartorpet-farjestad/129152025/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-28"
       },
       "129323095": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/valberg/valberg/129323095/",
@@ -1764,7 +1765,8 @@
       },
       "128842985": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/skoghall/128842985/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-28"
       },
       "129067003": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/129067003/",
@@ -1824,6 +1826,10 @@
       },
       "122837075": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/fritidshus/kristinehamn/kristinehamn/122837075/",
+        "status": "Till salu"
+      },
+      "130044325": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/kristinehamn/djurgarden/130044325/",
         "status": "Till salu"
       }
     },
@@ -2955,7 +2961,8 @@
       },
       "122755935": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/angelholm/skalderviken/122755935/",
-        "status": "Till salu"
+        "status": "REDO",
+        "andrad": "2026-12-28"
       },
       "127287581": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/rosengarden/127287581/",
@@ -3542,6 +3549,14 @@
       },
       "130122979": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/odakra/odakra/130122979/",
+        "status": "Till salu"
+      },
+      "106673676": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/villa/astorp/astorp/106673676/",
+        "status": "Till salu"
+      },
+      "122855983": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/tagaborg/122855983/",
         "status": "Till salu"
       }
     }

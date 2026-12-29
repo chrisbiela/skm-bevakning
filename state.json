@@ -1839,6 +1839,10 @@
       "129802009": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/kristinehamn/sannakajen/129802009/",
         "status": "Till salu"
+      },
+      "130211323": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/vaxnas/130211323/",
+        "status": "Till salu"
       }
     },
     "Helsingborg": {
@@ -2102,8 +2106,9 @@
       },
       "86451856": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/hoganas/arild/86451856/",
-        "status": "REDO",
-        "andrad": "2026-11-24"
+        "status": "Såld",
+        "andrad": "2026-12-29",
+        "sald": "2026-12-29"
       },
       "124237487": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/helsingborg/rosengarden/124237487/",

@@ -1616,7 +1616,9 @@
       },
       "129156341": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/hagaborg/129156341/",
-        "status": "REDO"
+        "status": "Såld",
+        "andrad": "2026-12-30",
+        "sald": "2026-12-30"
       },
       "128444141": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/karlstad/alster/128444141/",
@@ -1749,7 +1751,8 @@
       },
       "126576645": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/herrhagen/126576645/",
-        "status": "REDO"
+        "status": "Till salu",
+        "andrad": "2026-12-30"
       },
       "129738627": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/villa/storfors/storfors/129738627/",
@@ -1786,7 +1789,9 @@
       },
       "123417805": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/123417805/",
-        "status": "Till salu"
+        "status": "Såld",
+        "andrad": "2026-12-30",
+        "sald": "2026-12-30"
       },
       "130007805": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/130007805/",
@@ -1842,6 +1847,10 @@
       },
       "130211323": {
         "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/vaxnas/130211323/",
+        "status": "Till salu"
+      },
+      "129992665": {
+        "url": "https://www.skandiamaklarna.se/hitta-hem/bostadsratt/karlstad/tingvallastaden/129992665/",
         "status": "Till salu"
       }
     },
